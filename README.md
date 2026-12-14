@@ -1,3 +1,5 @@
+> **Note:** This was a course project for COSC 310, last updated in April 2025. It is no longer maintained, and its dependencies have known vulnerabilities, so please don't deploy it as is.
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/77607944-b3bb-4813-8c70-43efa5d501f2" alt="title">
    <p>Created by Tolu Akinwande, Harper Kerstens, Puneet Maan, Mika Panagsagan, and Jeel Patel.</p>
